@@ -1,6 +1,6 @@
 # 🍼 LilBaby — Baby Essentials E-Commerce Web Application
 
-Aplikasi web *e-commerce* perlengkapan bayi dan anak yang dibangun menggunakan **Laravel (MVC Architecture)**, **Blade Templating**, **Tailwind CSS**, dan **MySQL**[cite: 13]. Proyek ini dirancang untuk memudahkan pelanggan menjelajahi katalog produk kebutuhan bayi berdasarkan kategori, mengelola keranjang belanja berbasis *session*, serta melakukan pemesanan langsung terintegrasi dengan **WhatsApp**[cite: 13].
+Aplikasi web *e-commerce* perlengkapan bayi dan anak yang dibangun menggunakan **Laravel (MVC Architecture)**, **Blade Templating**, **Tailwind CSS**, dan **MySQL**. Proyek ini dirancang untuk memudahkan pelanggan menjelajahi katalog produk kebutuhan bayi berdasarkan kategori, mengelola keranjang belanja berbasis *session*, serta melakukan pemesanan langsung terintegrasi dengan **WhatsApp**.
 
 ![LilBaby Banner](public/images/babyimg.png)
 
@@ -27,10 +27,10 @@ Aplikasi web *e-commerce* perlengkapan bayi dan anak yang dibangun menggunakan *
 
 ## ✨ Fitur Unggulan
 
-- **Katalog Dinamis & Filter Kategori:** Data produk dikelola melalui migrasi dan *seeder* database MySQL, memungkinkan pengunjung menyaring produk secara instan berdasarkan kategori kebutuhan bayi (`baju`, `mainan`, `perlengkapan_tidur`, dan `perlengkapan_lain`)[cite: 13].
-- **Session-Based Shopping Cart:** Pengunjung dapat menambahkan produk ke keranjang, memperbarui jumlah beli, atau menghapus barang tanpa perlu registrasi akun yang rumit[cite: 13].
-- **Direct WhatsApp Order Integration:** Sistem secara otomatis menyusun format pesan pesanan lengkap beserta rincian harga dan total belanja yang siap dikirimkan ke nomor WhatsApp penjual dalam satu klik[cite: 13].
-- **Antarmuka Modern & Responsif:** Dibangun menggunakan **Tailwind CSS** dan **Font Awesome** dengan palet warna lembut yang ramah pengguna di berbagai ukuran layar[cite: 13].
+- **Katalog Dinamis & Filter Kategori:** Data produk dikelola melalui migrasi dan *seeder* database MySQL, memungkinkan pengunjung menyaring produk secara instan berdasarkan kategori kebutuhan bayi (`baju`, `mainan`, `perlengkapan_tidur`, dan `perlengkapan_lain`).
+- **Session-Based Shopping Cart:** Pengunjung dapat menambahkan produk ke keranjang, memperbarui jumlah beli, atau menghapus barang tanpa perlu registrasi akun yang rumit.
+- **Direct WhatsApp Order Integration:** Sistem secara otomatis menyusun format pesan pesanan lengkap beserta rincian harga dan total belanja yang siap dikirimkan ke nomor WhatsApp penjual dalam satu klik.
+- **Antarmuka Modern & Responsif:** Dibangun menggunakan **Tailwind CSS** dan **Font Awesome** dengan palet warna lembut yang ramah pengguna di berbagai ukuran layar.
 
 ---
 
