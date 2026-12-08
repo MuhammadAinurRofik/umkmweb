@@ -1,66 +1,65 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# 🍼 LilBaby — Baby Essentials E-Commerce Web Application
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+Aplikasi web *e-commerce* perlengkapan bayi dan anak yang dibangun menggunakan **Laravel (MVC Architecture)**, **Blade Templating**, **Tailwind CSS**, dan **MySQL**[cite: 13]. Proyek ini dirancang untuk memudahkan pelanggan menjelajahi katalog produk kebutuhan bayi berdasarkan kategori, mengelola keranjang belanja berbasis *session*, serta melakukan pemesanan langsung terintegrasi dengan **WhatsApp**[cite: 13].
 
-## About Laravel
+![LilBaby Banner](public/images/babyimg.png)
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+---
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+## 📋 Daftar Halaman & Fitur Utama
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+| No | Halaman / Modul | Fitur Utama | Controller / View |
+| :--- | :--- | :--- | :--- |
+| 1 | **Beranda (Home)** | *Hero banner* utama, ringkasan kategori unggulan (*Pakaian Bayi*, *Mainan Edukatif*, *Perlengkapan Tidur*), dan navigasi cepat ke katalog. | `resources/views/home/index.blade.php` |
+| 2 | **Katalog Produk (Products)** | Menampilkan seluruh produk dari database, filter berdasarkan 4 kategori (`Baju`, `Mainan`, `Perlengkapan Tidur`, `Perlengkapan Lainnya`), serta panduan cara pemesanan (*popup modal*). | `ProductController.php` & `products/index.blade.php` |
+| 3 | **Keranjang Belanja (Cart)** | Menyimpan item belanja ke dalam *Laravel Session*, mengubah kuantitas produk secara *real-time*, menghapus item, dan kalkulasi total harga otomatis. | `CartController.php` & `cart/index.blade.php` |
+| 4 | **Checkout via WhatsApp** | Menghasilkan tautan `wa.me` otomatis berisi rincian daftar barang, jumlah pesanan, dan total harga untuk diteruskan langsung ke penjual. | `resources/views/cart/index.blade.php` |
 
-## Learning Laravel
+---
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+## 📸 Tangkapan Layar (Screenshots)
 
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
+| Halaman Utama (Home) | Katalog & Filter Produk | Keranjang Belanja & Checkout WA |
+| :---: | :---: | :---: |
+| ![Home Page](public/images/screenshot-home.png) | ![Products Page](public/images/screenshot-products.png) | ![Cart Page](public/images/screenshot-cart.png) |
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+---
 
-## Laravel Sponsors
+## ✨ Fitur Unggulan
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+- **Katalog Dinamis & Filter Kategori:** Data produk dikelola melalui migrasi dan *seeder* database MySQL, memungkinkan pengunjung menyaring produk secara instan berdasarkan kategori kebutuhan bayi (`baju`, `mainan`, `perlengkapan_tidur`, dan `perlengkapan_lain`)[cite: 13].
+- **Session-Based Shopping Cart:** Pengunjung dapat menambahkan produk ke keranjang, memperbarui jumlah beli, atau menghapus barang tanpa perlu registrasi akun yang rumit[cite: 13].
+- **Direct WhatsApp Order Integration:** Sistem secara otomatis menyusun format pesan pesanan lengkap beserta rincian harga dan total belanja yang siap dikirimkan ke nomor WhatsApp penjual dalam satu klik[cite: 13].
+- **Antarmuka Modern & Responsif:** Dibangun menggunakan **Tailwind CSS** dan **Font Awesome** dengan palet warna lembut yang ramah pengguna di berbagai ukuran layar[cite: 13].
 
-### Premium Partners
+---
 
-- **[Vehikl](https://vehikl.com/)**
-- **[Tighten Co.](https://tighten.co)**
-- **[WebReinvent](https://webreinvent.com/)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel/)**
-- **[Cyber-Duck](https://cyber-duck.co.uk)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Jump24](https://jump24.co.uk)**
-- **[Redberry](https://redberry.international/laravel/)**
-- **[Active Logic](https://activelogic.com)**
-- **[byte5](https://byte5.de)**
-- **[OP.GG](https://op.gg)**
+## 📂 Struktur Direktori
 
-## Contributing
-
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
-
-## Code of Conduct
-
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
-
-## Security Vulnerabilities
-
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
-
-## License
-
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+```text
+├── app/
+│   ├── Http/
+│   │   └── Controllers/
+│   │       ├── CartController.php         # Logika tambah, update, hapus & hitung total keranjang
+│   │       └── ProductController.php      # Logika tampilan katalog & filter kategori produk
+│   └── Models/
+│       └── Product.php                    # Model Eloquent untuk tabel products
+├── database/
+│   ├── migrations/
+│   │   └── 2024_12_15_043535_create_products_table.php  # Skema tabel products
+│   └── seeders/
+│       ├── DatabaseSeeder.php             # Seeder utama aplikasi
+│       └── ProductSeeder.php              # Data awal katalog perlengkapan bayi
+└── resources/
+    └── views/
+        ├── layouts/
+        │   └── app.blade.php              # Master layout utama
+        ├── partials/
+        │   ├── navbar.blade.php           # Navigasi atas & ikon keranjang
+        │   └── footer.blade.php           # Footer & tautan media sosial
+        ├── home/
+        │   └── index.blade.php            # Tampilan halaman beranda
+        ├── products/
+        │   └── index.blade.php            # Tampilan daftar produk & filter
+        └── cart/
+            └── index.blade.php            # Tampilan keranjang belanja & tombol WhatsApp
