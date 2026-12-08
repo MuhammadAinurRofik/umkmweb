@@ -21,7 +21,7 @@ Aplikasi web *e-commerce* perlengkapan bayi dan anak yang dibangun menggunakan *
 
 | Halaman Utama (Home) | Katalog & Filter Produk | Keranjang Belanja & Checkout WA |
 | :---: | :---: | :---: |
-| ![Home Page](public/images/screenshot-home.png) | ![Products Page](public/images/screenshot-products.png) | ![Cart Page](public/images/screenshot-cart.png) |
+| ![Home Page](public/images/home2.png) | ![Products Page](public/images/produk.png) | ![Cart Page](public/images/cart.png) |
 
 ---
 
