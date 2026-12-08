@@ -2,7 +2,7 @@
 
 Aplikasi web *e-commerce* perlengkapan bayi dan anak yang dibangun menggunakan **Laravel (MVC Architecture)**, **Blade Templating**, **Tailwind CSS**, dan **MySQL**. Proyek ini dirancang untuk memudahkan pelanggan menjelajahi katalog produk kebutuhan bayi berdasarkan kategori, mengelola keranjang belanja berbasis *session*, serta melakukan pemesanan langsung terintegrasi dengan **WhatsApp**.
 
-![LilBaby Banner](public/images/babyimg.png)
+![LilBaby Banner](public/images/home.png)
 
 ---
 
